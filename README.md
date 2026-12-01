@@ -363,8 +363,8 @@ The example script plots:
 Clone the repository:
 
 ~~~bash
-git clone https://github.com/DrTol/1D_Storage_Multi-Node_Model-Python.git
-cd 1D_Storage_Multi-Node_Model-Python
+git clone https://github.com/DrTol/stratified-storage-multinode.git
+cd stratified-storage-multinode
 ~~~
 
 Install the dependencies:
@@ -506,7 +506,7 @@ If this repository contributes to scientific work, please cite the repository an
 
 Suggested software citation:
 
-**Tol, H. İ.** *1D Multi-Node Model for Stratified Thermal Energy Storage in Python.* GitHub repository: <code>DrTol/1D_Storage_Multi-Node_Model-Python</code>.
+**Tol, H. İ.** *1D Multi-Node Model for Stratified Thermal Energy Storage in Python.* GitHub repository: <code>DrTol/stratified-storage-multinode</code>.
 
 The previous README incorrectly referred to <code>pressure_loss_calculator-Python</code> in the citation section; that reference has been corrected here.
 
